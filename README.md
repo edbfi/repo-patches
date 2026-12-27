@@ -2,7 +2,7 @@
 
 Maintenance of the `edbfi/base-image` and `edbfi/website` mirrors has moved to [edbfi-ci/hotio](https://github.com/edbfi/edbfi-ci/tree/main/hotio). Make changes there, including edits to the [website overlay](https://github.com/edbfi/edbfi-ci/tree/main/hotio/website/overlay).
 
-This repository is retained for the history of edbfi’s adaptations of [hotio/base](https://github.com/hotio/base) and [hotio/website](https://github.com/hotio/website).
+This repository is retained for the history of edbfi's adaptations of [hotio/base](https://github.com/hotio/base) and [hotio/website](https://github.com/hotio/website). Do not run the retired sync tools or re-enable the watch and sync workflows here.
 
 ## License
 
